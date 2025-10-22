@@ -1,12 +1,13 @@
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Checkbox } from "@/components/ui/checkbox";
 import { ShoppingCart } from "lucide-react";
 
 const productsData = [
   {
     name: "Tas Belanja Lipat",
     description: "Ganti kantong plastik sekali pakai dengan tas lipat yang praktis dan kuat.",
-    image: "https://images.unsplash.com/photo-1593113646773-ae6345025d34?q=80&w=2070&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1593113646773-ae6345025d34?q=80&w=2070&auto=format=fit=crop",
   },
   {
     name: "Botol Minum Stainless",
@@ -45,7 +46,10 @@ const Products = () => {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {productsData.map((product, index) => (
-            <Card key={index} className="flex flex-col">
+            <Card key={index} className="flex flex-col relative">
+              <div className="absolute top-4 right-4 z-10">
+                <Checkbox id={`product-${index}`} aria-label={`Pilih ${product.name}`} className="h-5 w-5" />
+              </div>
               <CardHeader className="p-0">
                 <img src={product.image} alt={product.name} className="rounded-t-lg aspect-video object-cover" />
               </CardHeader>
