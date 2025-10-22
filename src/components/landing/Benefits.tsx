@@ -11,8 +11,17 @@ const Benefits = () => {
   return (
     <section id="manfaat" className="py-20 md:py-28 bg-blue-50/50">
       <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center px-4 md:px-6">
-        <div className="flex justify-center">
-          <img src="https://images.pexels.com/photos/73910/wind-power-wind-turbines-wind-farm-73910.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Energi Terbarukan" className="w-full max-w-md rounded-lg shadow-md" />
+        <div className="grid grid-cols-2 gap-4 items-center">
+          <img 
+            src="https://images.pexels.com/photos/73910/wind-power-wind-turbines-wind-farm-73910.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" 
+            alt="Energi Terbarukan - Kincir Angin" 
+            className="w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300" 
+          />
+          <img 
+            src="https://images.pexels.com/photos/159397/solar-panel-array-power-sun-electricity-159397.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" 
+            alt="Energi Terbarukan - Panel Surya" 
+            className="w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300" 
+          />
         </div>
         <div className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800">Manfaat Energi Terbarukan</h2>
