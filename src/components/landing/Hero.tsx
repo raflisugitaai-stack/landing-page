@@ -16,8 +16,9 @@ const Hero = () => {
             <Button size="lg" variant="outline">Hubungi Kami</Button>
           </div>
         </div>
-        <div className="flex justify-center">
-          <img src="https://images.pexels.com/photos/41951/solar-system-solar-power-energy-solar-cells-41951.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Ilustrasi Ramah Lingkungan" className="w-full max-w-md rounded-lg shadow-md" />
+        <div className="grid grid-cols-2 gap-4">
+          <img src="https://images.pexels.com/photos/41951/solar-system-solar-power-energy-solar-cells-41951.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Panel Surya" className="w-full h-full object-cover rounded-lg shadow-md" />
+          <img src="https://images.pexels.com/photos/3209045/pexels-photo-3209045.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Menanam Pohon" className="w-full h-full object-cover rounded-lg shadow-md" />
         </div>
       </div>
     </section>
