@@ -13,32 +13,32 @@ const productsData = [
   {
     name: "Tas Belanja Lipat",
     description: "Ganti kantong plastik sekali pakai dengan tas lipat yang praktis dan kuat.",
-    image: "https://images.unsplash.com/photo-1593113646773-ae6345025d34?q=80&w=2070&auto=format=fit=crop",
+    image: "https://images.unsplash.com/photo-1588920592153-52391450283d?q=80&w=2070&auto=format&fit=crop",
   },
   {
     name: "Botol Minum Stainless",
     description: "Kurangi sampah botol plastik dengan botol minum yang bisa dipakai berulang kali.",
-    image: "https://images.unsplash.com/photo-1611213256299-76f744377163?q=80&w=1964&auto=format=fit=crop",
+    image: "https://images.unsplash.com/photo-1559853328-05a7a6935732?q=80&w=1974&auto=format&fit=crop",
   },
   {
     name: "Sikat Gigi Bambu",
     description: "Alternatif ramah lingkungan untuk sikat gigi plastik konvensional.",
-    image: "https://images.unsplash.com/photo-1589365821289-c673b042a2a1?q=80&w=2070&auto=format=fit=crop",
+    image: "https://images.unsplash.com/photo-1629767012382-90994f38a827?q=80&w=2070&auto=format&fit=crop",
   },
   {
     name: "Cangkir Kopi Reusable",
     description: "Nikmati kopi favoritmu tanpa sampah dengan cangkir kopi yang bisa digunakan kembali.",
-    image: "https://images.unsplash.com/photo-1555553123-358b59511a17?q=80&w=1964&auto=format=fit=crop",
+    image: "https://images.unsplash.com/photo-1579786425958-8733c313d395?q=80&w=1974&auto=format&fit=crop",
   },
   {
     name: "Sampo Batang",
     description: "Kurangi sampah plastik di kamar mandi dengan sampo padat yang ramah lingkungan.",
-    image: "https://images.unsplash.com/photo-1629198725333-a594382a3516?q=80&w=2070&auto=format=fit=crop",
+    image: "https://images.unsplash.com/photo-1620916566398-39f16924296b?q=80&w=2070&auto=format&fit=crop",
   },
   {
     name: "Komposter Mini",
     description: "Ubah sisa makanan menjadi pupuk bernutrisi untuk tanamanmu dengan komposter ini.",
-    image: "https://images.unsplash.com/photo-1604201424525-51d4f631329f?q=80&w=1974&auto=format=fit=crop",
+    image: "https://images.unsplash.com/photo-1593113548210-2d0821c18c11?q=80&w=2070&auto=format=fit=crop",
   },
 ];
 
