@@ -8,9 +8,8 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import AddProductDialog from "./AddProductDialog";
 
-const initialProductsData = [
+const productsData = [
   {
     name: "Tas Belanja Lipat",
     description: "Ganti kantong plastik sekali pakai dengan tas lipat yang praktis dan kuat.",
@@ -44,12 +43,7 @@ const initialProductsData = [
 ];
 
 const Products = () => {
-  const [products, setProducts] = React.useState(initialProductsData);
   const [selectedProduct, setSelectedProduct] = React.useState<{name: string; image: string} | null>(null);
-
-  const handleAddProduct = (newProduct: { name: string; description: string; image: string }) => {
-    setProducts(prevProducts => [...prevProducts, newProduct]);
-  };
 
   return (
     <>
@@ -60,12 +54,8 @@ const Products = () => {
             <p className="text-gray-600 max-w-2xl mx-auto">Dukung gaya hidup minim sampah dengan produk-produk pilihan yang ramah lingkungan. Klik pada gambar untuk melihat lebih besar.</p>
           </div>
 
-          <div className="flex justify-center mb-8">
-            <AddProductDialog onAddProduct={handleAddProduct} />
-          </div>
-
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {products.map((product, index) => (
+            {productsData.map((product, index) => (
               <Card key={index} className="flex flex-col">
                 <CardHeader className="p-0">
                   <div className="cursor-pointer overflow-hidden rounded-t-lg" onClick={() => setSelectedProduct(product)}>
