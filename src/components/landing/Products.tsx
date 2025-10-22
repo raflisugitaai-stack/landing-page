@@ -18,6 +18,21 @@ const productsData = [
     description: "Alternatif ramah lingkungan untuk sikat gigi plastik konvensional.",
     image: "https://images.unsplash.com/photo-1589365821289-c673b042a2a1?q=80&w=2070&auto=format&fit=crop",
   },
+  {
+    name: "Cangkir Kopi Reusable",
+    description: "Nikmati kopi favoritmu tanpa sampah dengan cangkir kopi yang bisa digunakan kembali.",
+    image: "https://images.unsplash.com/photo-1555553123-358b59511a17?q=80&w=1964&auto=format&fit=crop",
+  },
+  {
+    name: "Sampo Batang",
+    description: "Kurangi sampah plastik di kamar mandi dengan sampo padat yang ramah lingkungan.",
+    image: "https://images.unsplash.com/photo-1629198725333-a594382a3516?q=80&w=2070&auto=format&fit=crop",
+  },
+  {
+    name: "Komposter Mini",
+    description: "Ubah sisa makanan menjadi pupuk bernutrisi untuk tanamanmu dengan komposter ini.",
+    image: "https://images.unsplash.com/photo-1604201424525-51d4f631329f?q=80&w=1974&auto=format&fit=crop",
+  },
 ];
 
 const Products = () => {
