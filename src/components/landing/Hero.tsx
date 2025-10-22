@@ -17,7 +17,7 @@ const Hero = () => {
           </div>
         </div>
         <div className="flex justify-center">
-          <img src="https://images.unsplash.com/photo-1532939163844-547f958e91b4?q=80&w=1974&auto=format&fit=crop" alt="Ilustrasi Ramah Lingkungan" className="w-full max-w-md rounded-lg shadow-md" />
+          <img src="https://images.pexels.com/photos/41951/solar-system-solar-power-energy-solar-cells-41951.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Ilustrasi Ramah Lingkungan" className="w-full max-w-md rounded-lg shadow-md" />
         </div>
       </div>
     </section>

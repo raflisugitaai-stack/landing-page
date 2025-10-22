@@ -13,32 +13,32 @@ const productsData = [
   {
     name: "Tas Belanja Lipat",
     description: "Ganti kantong plastik sekali pakai dengan tas lipat yang praktis dan kuat.",
-    image: "https://images.unsplash.com/photo-1588920592153-52391450283d?q=80&w=2070&auto=format&fit=crop",
+    image: "https://images.pexels.com/photos/6621472/pexels-photo-6621472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
   {
     name: "Botol Minum Stainless",
     description: "Kurangi sampah botol plastik dengan botol minum yang bisa dipakai berulang kali.",
-    image: "https://images.unsplash.com/photo-1559853328-05a7a6935732?q=80&w=1974&auto=format&fit=crop",
+    image: "https://images.pexels.com/photos/8532638/pexels-photo-8532638.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
   {
     name: "Sikat Gigi Bambu",
     description: "Alternatif ramah lingkungan untuk sikat gigi plastik konvensional.",
-    image: "https://images.unsplash.com/photo-1629767012382-90994f38a827?q=80&w=2070&auto=format&fit=crop",
+    image: "https://images.pexels.com/photos/4210315/pexels-photo-4210315.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
   {
     name: "Cangkir Kopi Reusable",
     description: "Nikmati kopi favoritmu tanpa sampah dengan cangkir kopi yang bisa digunakan kembali.",
-    image: "https://images.unsplash.com/photo-1579786425958-8733c313d395?q=80&w=1974&auto=format&fit=crop",
+    image: "https://images.pexels.com/photos/5858235/pexels-photo-5858235.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
   {
     name: "Sampo Batang",
     description: "Kurangi sampah plastik di kamar mandi dengan sampo padat yang ramah lingkungan.",
-    image: "https://images.unsplash.com/photo-1620916566398-39f16924296b?q=80&w=2070&auto=format&fit=crop",
+    image: "https://images.pexels.com/photos/6621281/pexels-photo-6621281.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
   {
     name: "Komposter Mini",
     description: "Ubah sisa makanan menjadi pupuk bernutrisi untuk tanamanmu dengan komposter ini.",
-    image: "https://images.unsplash.com/photo-1593113548210-2d0821c18c11?q=80&w=2070&auto=format=fit=crop",
+    image: "https://images.pexels.com/photos/6954211/pexels-photo-6954211.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
 ];
 
@@ -48,7 +48,7 @@ const Products = () => {
   return (
     <>
       <section id="produk" className="py-20 md:py-28 bg-white">
-        <div className="container mx-auto px-4 md:px-6">
+        <div className="container mx-auto px-4 md-px-6">
           <div className="text-center space-y-4 mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800">Produk Unggulan Kami</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Dukung gaya hidup minim sampah dengan produk-produk pilihan yang ramah lingkungan. Klik pada gambar untuk melihat lebih besar.</p>
