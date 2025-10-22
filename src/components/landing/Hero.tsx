@@ -17,7 +17,7 @@ const Hero = () => {
           </div>
         </div>
         <div className="flex justify-center">
-          <img src="/placeholder.svg" alt="Ilustrasi Ramah Lingkungan" className="w-full max-w-md" />
+          <img src="https://images.unsplash.com/photo-1532939163844-547f958e91b4?q=80&w=1974&auto=format&fit=crop" alt="Ilustrasi Ramah Lingkungan" className="w-full max-w-md rounded-lg shadow-md" />
         </div>
       </div>
     </section>

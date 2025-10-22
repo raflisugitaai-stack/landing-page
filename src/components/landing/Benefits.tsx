@@ -12,7 +12,7 @@ const Benefits = () => {
     <section id="manfaat" className="py-20 md:py-28 bg-blue-50/50">
       <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center px-4 md:px-6">
         <div className="flex justify-center">
-          <img src="/placeholder.svg" alt="Energi Terbarukan" className="w-full max-w-md rounded-lg" />
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=2070&auto=format&fit=crop" alt="Energi Terbarukan" className="w-full max-w-md rounded-lg shadow-md" />
         </div>
         <div className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800">Manfaat Energi Terbarukan</h2>

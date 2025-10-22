@@ -6,17 +6,17 @@ const productsData = [
   {
     name: "Tas Belanja Lipat",
     description: "Ganti kantong plastik sekali pakai dengan tas lipat yang praktis dan kuat.",
-    image: "/placeholder.svg",
+    image: "https://images.unsplash.com/photo-1593113646773-ae6345025d34?q=80&w=2070&auto=format&fit=crop",
   },
   {
     name: "Botol Minum Stainless",
     description: "Kurangi sampah botol plastik dengan botol minum yang bisa dipakai berulang kali.",
-    image: "/placeholder.svg",
+    image: "https://images.unsplash.com/photo-1611213256299-76f744377163?q=80&w=1964&auto=format&fit=crop",
   },
   {
     name: "Sikat Gigi Bambu",
     description: "Alternatif ramah lingkungan untuk sikat gigi plastik konvensional.",
-    image: "/placeholder.svg",
+    image: "https://images.unsplash.com/photo-1589365821289-c673b042a2a1?q=80&w=2070&auto=format&fit=crop",
   },
 ];
 
@@ -31,10 +31,10 @@ const Products = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {productsData.map((product, index) => (
             <Card key={index} className="flex flex-col">
-              <CardHeader>
+              <CardHeader className="p-0">
                 <img src={product.image} alt={product.name} className="rounded-t-lg aspect-video object-cover" />
               </CardHeader>
-              <CardContent className="flex-grow">
+              <CardContent className="flex-grow pt-6">
                 <CardTitle className="mb-2">{product.name}</CardTitle>
                 <p className="text-gray-600 text-sm">{product.description}</p>
               </CardContent>
